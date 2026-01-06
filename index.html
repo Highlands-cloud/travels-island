@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>404 – Seite nicht gefunden</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: #0f0f0f;
+      color: #e0e0e0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .container {
+      text-align: center;
+      max-width: 600px;
+      padding: 2rem;
+    }
+    h1 {
+      font-size: 5rem;
+      margin-bottom: 0.5rem;
+    }
+    p {
+      font-size: 1.1rem;
+      color: #aaa;
+    }
+    button {
+      margin-top: 2rem;
+      padding: 0.8rem 1.5rem;
+      font-size: 1rem;
+      background: #222;
+      color: #eee;
+      border: 1px solid #444;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #333;
+    }
+    .hint {
+      margin-top: 2rem;
+      font-size: 0.85rem;
+      color: #555;
+    }
+  </style>
+
+  <script>
+    const tiktokLink = "https://vm.tiktok.com/ZGdmSH1rL/";
+
+    // Automatische Weiterleitung nach 5 Sekunden
+    setTimeout(() => {
+      window.location.href = tiktokLink;
+    }, 5000);
+
+    // Zurück-Button = auch TikTok 😈
+    function goBack() {
+      window.location.href = tiktokLink;
+    }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <h1>404</h1>
+    <p>Diese Seite existiert nicht.</p>
+    <p>Du kannst zur vorherigen Seite zurückkehren.</p>
+
+    <button onclick="goBack()">← Zurück</button>
+
+    <div class="hint">
+      Fehlercode: TT-404<br>
+      Automatische Umleitung aktiv…
+    </div>
+  </div>
+</body>
+</html>
